@@ -1,0 +1,7 @@
+{
+  "name": "tadam",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "header": {
+    "title": "Aphorism Manager"
+  },
+  "table": {
+    "headerText": "Aphorism",
+    "headerActions": "Actions",
+    "empty": "No aphorisms yet",
+    "addFirst": "Add first aphorism"
+  },
+  "actions": {
+    "add": "Add aphorism",
+    "edit": "Edit",
+    "delete": "Delete",
+    "copy": "Copy",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  },
+  "modal": {
+    "addTitle": "Add aphorism",
+    "editTitle": "Edit aphorism",
+    "deleteTitle": "Delete aphorism",
+    "deleteConfirm": "Are you sure you want to delete this aphorism?",
+    "textPlaceholder": "Enter aphorism text...",
+    "textLabel": "Aphorism text"
+  },
+  "validation": {
+    "required": "Text cannot be empty",
+    "maxLength": "Text cannot be longer than 1000 characters"
+  },
+  "toast": {
+    "copied": "Copied",
+    "saved": "Saved",
+    "deleted": "Deleted",
+    "networkError": "Network error",
+    "copyFailed": "Failed to copy"
+  },
+  "pagination": {
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page {current} of {total}"
+  }
+}
